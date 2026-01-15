@@ -1,0 +1,2 @@
+# markdown-toc - Python 3.11+
+# Sem dependencias externas — so stdlib
