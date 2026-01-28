@@ -36,7 +36,7 @@ class Numberer:
         # Se nao estamos no nivel base, garante que niveis intermediarios existam
         for i in range(nivel):
             if i not in self.contadores:
-                self.contadores[i] = 1  # assume primeiro item
+                self.contadores[i] = 0  # nivel intermediario nao iniciado
 
         # Constroi string de numeracao
         partes = []
